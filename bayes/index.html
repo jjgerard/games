@@ -130,5 +130,6 @@
   if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(r => r.forEach(x => x.unregister()));
   if (window.caches) caches.keys().then(k => k.forEach(x => caches.delete(x)));
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "32366b54719f41679aa810f7286f4313"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
